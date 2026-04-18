@@ -1,0 +1,6 @@
+terraform.tfstate
+secret.txt
+terraform.tfstate.backup
+.terraform
+.terraform.lock.hcl
+
